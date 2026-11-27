@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>易演 隐私政策 · Yiyan Privacy Policy</title>
+<style>
+:root { color-scheme: light dark; --fg: #1d1d1f; --bg: #fbfaf7; --muted: #6e6e73; --line: #d9d6cf; --link: #8a4b12; }
+@media (prefers-color-scheme: dark) { :root { --fg: #ecebe7; --bg: #171614; --muted: #a3a09a; --line: #3a3833; --link: #e0a468; } }
+body { margin: 0; background: var(--bg); color: var(--fg);
+  font: 17px/1.75 -apple-system, "PingFang SC", "Noto Sans SC", "Helvetica Neue", Arial, sans-serif; }
+main { max-width: 44rem; margin: 0 auto; padding: 2.5rem 1rem 4rem; }
+h1 { font-size: 1.7rem; line-height: 1.3; margin: 0 0 1rem; }
+h2 { font-size: 1.15rem; margin: 2.2rem 0 .6rem; }
+p, ul { margin: 0 0 1rem; }
+ul { padding-left: 1.3rem; }
+li { margin-bottom: .45rem; }
+hr { border: 0; border-top: 1px solid var(--line); margin: 3rem 0; }
+code { font: .9em ui-monospace, Menlo, monospace; }
+a { color: var(--link); overflow-wrap: anywhere; }
+</style>
+</head>
+<body>
+<main>
+<h1>易演 隐私政策</h1>
+<p>生效日期：2026 年 11 月 27 日</p>
+<p>易演（以下称「本 App」）是一款传统历法、卦象可视化与决策日志工具。本 App 没有账号系统，没有自己的服务器，不做广告，不做跨 App 跟踪，不使用任何第三方统计或分析 SDK。</p>
+<p>本政策只适用于 App Store 上发布的版本。这个版本没有填写任何推演服务地址，除第二节所说的 xAI 以外不连接任何服务器。</p>
+<h2>一、只保存在你设备上的内容</h2>
+<p>下面这些内容保存在你设备上本 App 的存储空间里，不会上传给开发者：</p>
+<ul>
+  <li>复盘日志：你写的问题、排盘结果和报告。</li>
+  <li>易林的起卦记录、校准记录（你登记的预测和应验情况，含你写的问题原文）。</li>
+  <li>设置：你选的城市或经度、Grok 模型名称、「同一问题 24 小时内已起过卦」的记录（只存问题文字的摘要、所得的卦、起卦时间和当时选的问法，不存问题原文）。</li>
+  <li>你填入的 xAI API 密钥：只存在系统钥匙串里，设为「仅本设备」，不会随备份转移到别的设备。</li>
+</ul>
+<p>你的设备备份（iCloud 或电脑备份）会带上这些内容，这由你的系统备份设置决定。密钥即使进了备份，也只能恢复到原来这台设备，不会转移到别的设备。删除本 App，钥匙串以外的内容随之删除；系统钥匙串里的密钥在删除 App 之后可能仍然保留，所以请先在「AI 报告设置」里删除密钥，再删除 App。</p>
+<h2>二、什么时候会把内容发给第三方</h2>
+<p>只有一种情况：你自己在「AI 报告设置」里填入并保存了 xAI（Grok）的 API 密钥。保存前 App 会弹出确认。</p>
+<p>保存密钥之后，每次生成推演或易林的 AI 解读时，本 App 会把以下内容直接发送给 xAI（<code>api.x.ai</code>），由它生成文字解读：</p>
+<ul>
+  <li>你写的问题、所选的类别，以及你选的是「希望它发生」还是「担心它发生」；问感情、婚姻的推演还会因你选的性别而带上相应的取用。</li>
+  <li>排盘结果：卦象、起卦时刻的真太阳时（由经度算出，带有你的时区）和干支、当时太阳在黄道上的位置，App 据此算出的结论、时间和对方特征，以及相关的经典原文。其中不含经度数值和城市名；但真太阳时带有你的时区，它与实际时间的差别可以大致反映你所在的经度。</li>
+  <li>易林则是所得的那首林辞及其卦名、校注，App 据此算出的结论和时间，以及当天的日期。</li>
+</ul>
+<p>和任何网络请求一样，xAI 还会看到你的 IP 地址和每次请求的时间。</p>
+<p>这些内容由你自己的 xAI 账户发出，xAI 如何处理它们，以 xAI 的隐私政策和你与 xAI 的约定为准。开发者收不到这些内容，也看不到你的密钥。</p>
+<p>不想发送：在「AI 报告设置」里删除密钥即可。没有密钥时，排盘和报告都在你的设备上完成，问题不会发给任何人。</p>
+<p>另外，易林的结果页有一个「AI 解读提示词」分享按钮：只有你自己点它，系统的分享面板才会把那段提示词（含你的问题、那首林辞和 App 算出的各项数值）交给你选的对象。</p>
+<h2>三、权限</h2>
+<ul>
+  <li>定位（使用期间）：只在你点「使用当前 GPS 经度」时取一次位置，只用其中的经度来换算真太阳时。经度保存在本机设置里，不发给开发者。你也可以不开定位，手动选城市。</li>
+  <li>运动传感器：用于「摇一摇」起卦，只在起卦页面读取，读数不保存、不发送。</li>
+  <li>日历（只写）、本地网络：App Store 上发布的版本没有使用这两项权限的功能，不会请求它们。</li>
+</ul>
+<h2>四、健康、财务与法律</h2>
+<p>本 App 的内容是传统文化与自我复盘的参考，不是医疗、投资或法律意见。涉及健康、钱或法律的事，请以医生、专业顾问或律师的意见为准。请不要在问题里写入你不愿发给 xAI 的敏感信息。</p>
+<h2>五、儿童</h2>
+<p>本 App 不面向 13 岁以下儿童，也不会有意收集儿童的个人信息。</p>
+<h2>六、变更与联系</h2>
+<p>本政策有实质变更时，会更新本页的生效日期，并在 App 的更新说明里提示。有疑问请在这里提出：<a href="https://github.com/larryfang/yiyan-privacy/issues">https://github.com/larryfang/yiyan-privacy/issues</a>。这个页面是公开的，请不要在里面写个人敏感信息。</p>
+<hr>
+<h1 lang="en">Yiyan (易演) Privacy Policy</h1>
+<p>Effective date: 27 November 2026</p>
+<p>Yiyan is a classical calendar, hexagram visualisation and decision journal app. It has no accounts and no server of its own. It shows no advertising, does no cross-app tracking and uses no third-party analytics SDK.</p>
+<p>This policy covers the version published on the App Store only. That version has no reading-server address and contacts no server other than xAI, as described below.</p>
+<p><strong>Kept on your device only.</strong> Your journal (questions, charts, reports), the Yilin cast and calibration records (which include the text of your question), your settings (city or longitude, model name, a 24-hour record of questions already cast, stored as a digest with the cast time and not as text) stay in the app's storage on your device. An xAI API key that you enter is stored in the system Keychain, this device only. Your device backup may include these items; the key does not move to another device, even from a backup. Deleting the app deletes these items except the key: a Keychain entry can stay after the app is deleted, so delete the key in the app's AI report settings first.</p>
+<p><strong>Sent to a third party only if you turn it on.</strong> If you save your own xAI (Grok) API key in the app, and confirm the dialog, then each time an AI reading is generated the app sends directly to xAI (<code>api.x.ai</code>): the question you wrote, the category, whether you marked the outcome as hoped for or feared, for a relationship or marriage chart the roles that follow from your selected gender, and the chart result (hexagram, the true solar time of the cast, derived from the longitude and carrying your UTC offset, its sexagenary date, the sun's position at that time, the conclusion, timing and counterpart traits the app worked out from it, and the related classical text) or the Yilin verse with its name and editorial note, the conclusion and timing worked out from it, and the current date. No longitude value and no city name is sent; but the true solar time carries your time zone, and its difference from the actual time roughly reflects your longitude. As with any network request, xAI also sees your IP address and the time of each request. The request goes out under your own xAI account; xAI's privacy policy applies. The developer does not receive this content or your key. Delete the key in the app to stop. With no key, everything is computed on the device and your question is sent to no one. The Yilin result screen also has an "AI 解读提示词" (AI prompt) share button: only when you tap it does the system share sheet pass that prompt (your question, the verse and the values the app computed) to the recipient you choose.</p>
+<p><strong>Permissions.</strong> Location (while in use): read once when you tap "use current GPS longitude"; only the longitude is used, to compute true solar time, and it is stored on the device. Motion sensor: for shake-to-cast only, read only on the casting screen; not stored, not sent. Calendar (write-only) and local network: no feature in the version published on the App Store uses them and it does not ask for them.</p>
+<p><strong>Not professional advice.</strong> The content is a cultural and self-review aid, not medical, financial or legal advice. Do not put sensitive information in a question that you do not want to send to xAI.</p>
+<p><strong>Children.</strong> The app is not directed to children under 13 and does not knowingly collect personal information from children.</p>
+<p><strong>Changes and contact.</strong> Material changes will update the effective date and be noted in the release notes. Contact: open an issue at <a href="https://github.com/larryfang/yiyan-privacy/issues">https://github.com/larryfang/yiyan-privacy/issues</a>. That page is public; do not put sensitive personal information in it.</p>
+</main>
+</body>
+</html>
